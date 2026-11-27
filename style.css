@@ -273,8 +273,5 @@ section form button {
     width: 100%;
     height: auto;
   }
-  
-#cart table{
-    overflow-x: auto;
-  }
+
 }
