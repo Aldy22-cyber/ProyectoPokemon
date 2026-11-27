@@ -19,41 +19,47 @@
                     <a href="../paginas/nosotros.html">Nosotros</a>
                     <a href="../paginas/productos.html">Productos</a>
                     <a href="../paginas/contacto.html">Contacto</a>
-                    <a href="../paginas/carrito.html">Carrito</a>
+                    <a href="../paginas/carrito.html" class="carrito-icono">
+                        🛒<span id="contador-carrito">0</span>
+                    </a>
                 </ul>
             </nav>
         </div>
     </header>
     <main>
         <h2>Tarjetas Coleccionables</h2>
-        <div class="producto-grid">
+        <div id="producto">
             <div class="producto-card">
                 <img src="" alt="Tarjeta 1">
-                <h3>Tarjeta 1</h3>
-                <p>Descripción de la tarjeta 1.</p>
-                <p>Precio: $15.00</p>
-                <button>Añadir al carrito</button>
+                <p class="descripcion">Descripción de la tarjeta 1.</p>
+                <p class="precio">$15.00</p>
+                <input type="number" class="cantidad" value="1" min="1" max="5">
+                <button class="añadir" data-id="1" data-nombre="Tarjeta 1" data-precio="15.00">Añadir al
+                    carrito</button>
             </div>
             <div class="producto-card">
                 <img src="" alt="Tarjeta 2">
-                <h3>Tarjeta 2</h3>
-                <p>Descripción de la tarjeta 2.</p>
-                <p>Precio: $15.00</p>
-                <button>Añadir al carrito</button>
+                <p class="descripcion">Descripción de la tarjeta 2.</p>
+                <p class="precio">$15.00</p>
+                <input type="number" class="cantidad" value="1" min="1" max="5">
+                <button class="añadir" data-id="2" data-nombre="Tarjeta 2" data-precio="15.00">Añadir al
+                    carrito</button>
             </div>
             <div class="producto-card">
                 <img src="" alt="Tarjeta 3">
-                <h3>Tarjeta 3</h3>
-                <p>Descripción de la tarjeta 3.</p>
-                <p>Precio: $20.00</p>
-                <button>Añadir al carrito</button>
+                <p class="descripcion">Descripción de la tarjeta 3.</p>
+                <p class="precio">$20.00</p>
+                <input type="number" class="cantidad" value="1" min="1" max="5">
+                <button class="añadir" data-id="3" data-nombre="Tarjeta 3" data-precio="20.00">Añadir al
+                    carrito</button>
             </div>
             <div class="producto-card">
                 <img src="" alt="Tarjeta 4">
-                <h3>Tarjeta 4</h3>
-                <p>Descripción de la tarjeta 4.</p>
-                <p>Precio: $20.00</p>
-                <button>Añadir al carrito</button>
+                <p class="descripcion">Descripción de la tarjeta 4.</p>
+                <p class="precio">$20.00</p>
+                <input type="number" class="cantidad" value="1" min="1" max="5">
+                <button class="añadir" data-id="4" data-nombre="Tarjeta 4" data-precio="20.00">Añadir al
+                    carrito</button>
                 <!-- Agrega más productos según sea necesario -->
             </div>
 
@@ -65,7 +71,9 @@
 
     </footer>
 
-    <script src="/Servidor/script.js"></script>
+    <script src="../servidor/carrito.js" defer></script>
+    <script src="../servidor/script.js" defer></script>
+
 
 </body>
 

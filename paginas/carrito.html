@@ -19,20 +19,53 @@
                     <a href="../paginas/nosotros.html">Nosotros</a>
                     <a href="../paginas/productos.html">Productos</a>
                     <a href="../paginas/contacto.html">Contacto</a>
-                    <a href="../paginas/carrito.html">Carrito</a>
+                    <a href="../paginas/carrito.html" class="carrito-icono">
+                        🛒<span id="contador-carrito">0</span>
+                    </a>
                 </ul>
             </nav>
         </div>
     </header>
     <main>
-        <h2>Carrito de Compras</h2>
+        <!-- ==================== TABLA CARRITO ==================== -->
+        <section id="cart" class="tarjeta">
+            <table>
+                <thead>
+                    <tr>
+                        <th>PRODUCTO</th>
+                        <th>DESCRIPCION</th>
+                        <th>CANTIDAD</th>
+                        <th>SUBTOTAL</th>
+                        <th>ELIMINAR</th>
+                    </tr>
+                </thead>
+                <tbody id="tabla_carrito"></tbody>
+            </table>
+        </section>
+        <!-- ==================== CUPÓN Y TOTAL ==================== -->
+              <table id="total-table">
+                <td>
+                    <input type="text" placeholder="Ingresa tu cupón">
+                    <button class="aplicar">Aplicar</button>
+                </td>
+                <tr>
+                    <td>Envío</td>
+                    <td>Gratis</td>
+                </tr>
+                <tr>
+                    <td><strong>Total</strong></td>
+                    <td><strong id="total">$0.00</strong></td>
+                </tr>
+              </table>
+
     </main>
 
     <footer>
         <p>© 2026 Tu Tienda de Videojuegos. Todos los derechos reservados.</p>
 
     </footer>
-    <script src="/Servidor/script.js"></script>
+    <script src="../servidor/carrito.js" defer></script>
+    <script src="../servidor/script.js" defer></script>
 
 </body>
 

@@ -19,7 +19,8 @@
                     <a href="../paginas/nosotros.html">Nosotros</a>
                     <a href="../paginas/productos.html">Productos</a>
                     <a href="../paginas/contacto.html">Contacto</a>
-                    <a href="../paginas/carrito.html">Carrito</a>
+                    <a href="../paginas/carrito.html" class="carrito-icono">
+                        🛒<span id="contador-carrito">0</span>
                 </ul>
             </nav>
         </div>
@@ -39,7 +40,7 @@
             Una comunidad de entrenadores apasionados dedicados a explorar el universo de los videojuegos de Pokémon.
             Desde los icónicos píxeles en blanco y negro de la Game Boy hasta los vastos mundos abiertos de la Nintendo
             Switch.
-            </p>
+        </p>
     </main>
     <h3>Reseñas</h3>
     <div class="reseñas-grid">
@@ -71,7 +72,9 @@
 
     </footer>
 
-    <script src="/Servidor/script.js"></script>
+    <script src="../servidor/carrito.js" defer></script>
+    <script src="../servidor/script.js" defer></script>
+
 
 </body>
 
