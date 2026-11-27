@@ -225,8 +225,9 @@ section form button {
 
 #cart table {
   width: 100%;
+  min-width: 600px;      /* debajo de este ancho aparece el scroll */
   border-collapse: collapse;
-  table-layout: fixed; /* columnas de ancho fijo, no cambian al quitar productos */
+  table-layout: fixed;   /* se mantiene: las columnas no cambian al quitar productos */
 }
 
 #cart th,
@@ -239,7 +240,7 @@ section form button {
 
 .cantidad {
   width: 60px;
-  padding: 5px;
+  padding: 4px;
   text-align: center;
   border: 2px solid black;
 }
@@ -272,5 +273,8 @@ section form button {
     width: 100%;
     height: auto;
   }
-
+  
+#cart table{
+    overflow-x: auto;
+  }
 }
