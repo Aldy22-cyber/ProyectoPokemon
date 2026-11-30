@@ -100,13 +100,8 @@ footer {
   align-items: center;
 }
 
-/* Estilos para la pagina de Nosotros */
-p {
-  font-family: 'Roboto Mono', monospace;
-  text-align: center;
-  font-size: 20px;
-  color: black;
-}
+/* Estilos para la pagina de Contacto */
+
 h2,
 h3 {
   font-family: 'Roboto Mono', monospace;
@@ -129,8 +124,6 @@ h3 {
   text-align: center;
 }
 
-
-/* Estilos para la pagina de Contacto */
 .descripcion {
   margin: 20px auto;
   font-family: 'Roboto Mono', monospace;
@@ -140,6 +133,7 @@ h3 {
   background-color: rgba(137, 195, 45, 0.29);
   border: 2px solid black;
 }
+
 section form {
   max-width: 400px;
   margin: 40px auto;
@@ -149,7 +143,8 @@ section form {
   border: 2px solid black;
   border-radius: 8px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  font-family:  roboto mono, monospace;;
+  font-family: roboto mono, monospace;
+  ;
   text-align: center;
   font-size: 18px;
 }
@@ -195,63 +190,162 @@ section form button {
 /* Estilos para Productos */
 #producto {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 20px;
   padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .producto-card {
-  background-color: rgba(137, 195, 45, 0.29);
-  border: 2px solid black;
-  border-radius: 8px;
-  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 15px;
+  background: rgba(137, 195, 45, 0.29);
+  border: 2px solid #000;
+  border-radius: 12px;
   text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
+
+.producto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.producto-card img {
+  width: 100%;
+  max-width: 200px;
+  aspect-ratio: 245 / 337;
+  object-fit: contain;
+}
+
+.producto-card .nombre {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.producto-card .descripcion {
+  font-size: 0.85rem;
+  color: #555;
+  margin: 0;
+}
+
+.producto-card .precio {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: black;
+  margin: 0;
+}
+
+.producto-card .cantidad {
+  width: 60px;
+  padding: 5px;
+  text-align: center;
+  border: 2px solid #000;
+  border-radius: 6px;
+}
+
+.producto-card .añadir {
+  margin-top: auto;
+  width: 100%;
+  padding: 10px;
+  background: #ffcb05;
+  color: #000;
+  font-weight: bold;
+  border: 2px solid #000;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.producto-card .añadir:hover {
+  background: #3b4cca;
+  color: black;
+}
+
 
 /* Estilos para la pagina de Carrito */
-
-#total-table {
-  margin: 20px auto;
-  font-family: 'Roboto Mono', monospace;  
-  padding: 7px;
-  border: 2px solid black;
+#cart tr.producto-card {
+  display: table-row;
+  border: none;
+  box-shadow: none;
+  transform: none;
 }
 
-.carrito-icono {
-  position: relative;
-  display: inline-block;
-  text-decoration: none;
+#cart th:nth-child(1) {
+  width: 18%;
+}
+
+#cart th:nth-child(2) {
+  width: 20%;
+}
+
+#cart th:nth-child(3) {
+  width: 24%;
+}
+
+#cart th:nth-child(4) {
+  width: 12%;
+}
+
+#cart th:nth-child(5) {
+  width: 14%;
+}
+
+#cart th:nth-child(6) {
+  width: 12%;
 }
 
 #cart table {
   width: 100%;
-  min-width: 600px;      /* debajo de este ancho aparece el scroll */
+  table-layout: fixed;
   border-collapse: collapse;
-  table-layout: fixed;   /* se mantiene: las columnas no cambian al quitar productos */
+  margin-top: 20px;
+}
+
+#cart td img {
+  width: 60px;
+  max-width: 60px;
+  height: auto;
+  aspect-ratio: auto;
 }
 
 #cart th,
 #cart td {
-  padding: 10px;
+  padding: 2px;
   text-align: center;
-  vertical-align: middle;
-  border: 2px solid black;
-}  
-
-.cantidad {
-  width: 60px;
-  padding: 4px;
-  text-align: center;
-  border: 2px solid black;
+  border: 2px solid #000;
+  word-wrap: break-word;
 }
 
-.vacio {
-  text-align: center;
-  font-family: 'Roboto Mono', monospace;
-  font-size: 18px;
-  color: black;
+#cart th {
+  background: #ffcb05;
 }
 
+
+#cart .quitar {
+  padding: 6px 10px;
+  background: #d32f2f;
+  color: #fff;
+  border: 2px solid #000;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#total-table {
+  align-items: center;
+  padding: 8px;
+  background: #ffcb05;
+  border: 2px solid #000;
+  margin-top: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 20px;
+}
 
 /* Estilos para pantallas pequeñas */
 @media (max-width: 768px) {
@@ -274,4 +368,20 @@ section form button {
     height: auto;
   }
 
+  #producto {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 10px;
+  }
+
+  #cart th:nth-child(3),
+  #cart td:nth-child(3) {
+    display: none;
+  }
+
+  #cart th,
+  #cart td {
+    padding: 5px;
+    font-size: 0.8rem;
+  }
 }

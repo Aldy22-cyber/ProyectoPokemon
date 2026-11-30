@@ -16,7 +16,6 @@
             <nav class="nav">
                 <ul>
                     <a href="../index.html">Inicio</a>
-                    <a href="../paginas/nosotros.html">Nosotros</a>
                     <a href="../paginas/productos.html">Productos</a>
                     <a href="../paginas/contacto.html">Contacto</a>
                     <a href="../paginas/carrito.html" class="carrito-icono">
@@ -32,31 +31,35 @@
             <table>
                 <thead>
                     <tr>
+                        <th>IMAGEN</th>
                         <th>PRODUCTO</th>
                         <th>DESCRIPCION</th>
                         <th>CANTIDAD</th>
-                        <th>SUBTOTAL</th>
-                        <th>ELIMINAR</th>
+                        <th>PRECIO</th>
+                        <th>QUITAR</th>
                     </tr>
                 </thead>
                 <tbody id="tabla_carrito"></tbody>
             </table>
         </section>
         <!-- ==================== CUPÓN Y TOTAL ==================== -->
-              <table id="total-table">
-                <td>
-                    <input type="text" placeholder="Ingresa tu cupón">
-                    <button class="aplicar">Aplicar</button>
-                </td>
-                <tr>
-                    <td>Envío</td>
-                    <td>Gratis</td>
-                </tr>
-                <tr>
-                    <td><strong>Total</strong></td>
-                    <td><strong id="total">$0.00</strong></td>
-                </tr>
-              </table>
+        <table id="total-table">
+            <td>
+                <input type="text" placeholder="Ingresa tu cupón">
+                <button class="aplicar">Aplicar</button>
+            </td>
+            <tr>
+                <td>Envío</td>
+                <td>Gratis</td>
+            </tr>
+            <tr>
+                <td><strong>Total</strong></td>
+                <td><strong id="total">$0.00</strong></td>
+            </tr>
+            <td>
+            <button class="compra">Procesar Pago</button>
+            </td>
+        </table>
 
     </main>
 
